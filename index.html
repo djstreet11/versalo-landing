@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Versalo: translate your Shopify store into 30 languages</title>
+<meta name="description" content="Versalo translates your Shopify store into 30 languages in one click. Translated pages Google can index, wording you can edit, $19/month.">
+<link rel="canonical" href="https://djstreet11.github.io/versalo-landing/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Versalo">
+<meta property="og:title" content="Sell in 30 languages by Friday">
+<meta property="og:description" content="Translate your Shopify store into 30 languages in one click. Starter plan, $19/month.">
+<meta property="og:url" content="https://djstreet11.github.io/versalo-landing/">
+<meta property="og:image" content="https://djstreet11.github.io/versalo-landing/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Sell in 30 languages by Friday. Versalo for Shopify stores.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232340c7'/%3E%3Cpath d='M8 9l8 15 8-15' fill='none' stroke='%23fff' stroke-width='4'/%3E%3C/svg%3E">
+<style>
+:root {
+  --ink: #15182b;
+  --soft: #555a70;
+  --line: #dcdee6;
+  --tint: #f4f5f8;
+  --action: #2340c7;
+  --error: #b3261e;
+  --edge: clamp(20px, 4.5vw, 72px);
+}
+* { box-sizing: border-box; margin: 0; }
+[hidden] { display: none !important; }
+html { scroll-behavior: smooth; }
+body { font: 18px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: var(--ink); background: #fff; overflow-wrap: break-word; }
+header, main, footer { max-width: 1440px; margin: 0 auto; padding: 0 var(--edge); }
+a { color: inherit; }
+:focus-visible { outline: 3px solid var(--action); outline-offset: 3px; }
+
+h1, h2, h3 { font-weight: 640; text-wrap: balance; }
+h1 { font-size: clamp(44px, 8vw, 116px); line-height: 1; letter-spacing: -.04em; max-width: 11em; }
+h2 { font-size: clamp(34px, 4.6vw, 64px); line-height: 1.05; letter-spacing: -.03em; }
+h3 { font-size: clamp(25px, 2.4vw, 34px); line-height: 1.15; letter-spacing: -.02em; }
+.lead { font-size: clamp(20px, 1.8vw, 25px); line-height: 1.4; color: var(--soft); max-width: 32em; text-wrap: pretty; }
+
+.button { display: inline-block; padding: 15px 26px; border: 0; border-radius: 10px; background: var(--action); color: #fff; font-family: inherit; font-size: 18px; font-weight: 600; line-height: 1.3; text-align: center; text-decoration: none; cursor: pointer; transition: background .15s; }
+.button:hover { background: #182e96; }
+
+header { display: flex; justify-content: space-between; align-items: center; padding-block: 20px; }
+.logo { font-size: 24px; font-weight: 700; letter-spacing: -.03em; text-decoration: none; }
+nav a { display: inline-block; padding: 10px 0; }
+
+/* Hero */
+.hero { padding-top: clamp(32px, 4vw, 56px); }
+.hero .lead { margin: 24px 0 28px; }
+.shop { margin-top: clamp(40px, 4.5vw, 64px); border: 1px solid var(--line); border-radius: 16px; overflow: hidden; box-shadow: 0 30px 70px -40px rgb(35 64 199 / .45); }
+.shop svg { display: block; width: 100%; height: clamp(170px, 23vw, 330px); }
+.langs { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1px; background: var(--line); }
+.langs > div { display: flex; flex-direction: column; gap: 6px; padding: clamp(16px, 2vw, 30px); background: #fff; }
+.langs strong { font-size: clamp(20px, 1.9vw, 27px); line-height: 1.2; letter-spacing: -.01em; }
+.langs p { font-size: 17px; color: var(--soft); margin-bottom: 12px; }
+.langs span { margin-top: auto; padding: 11px 8px; border-radius: 8px; background: var(--ink); color: #fff; font-size: 16px; text-align: center; }
+
+/* Benefits */
+.benefits { padding-top: clamp(80px, 10vw, 150px); }
+.grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-top: clamp(32px, 4vw, 56px); }
+.benefit { display: flex; flex-direction: column; gap: 14px; padding: clamp(22px, 3vw, 44px); border-radius: 16px; background: var(--tint); }
+.benefit > p { color: var(--soft); max-width: 36em; }
+.wide { grid-column: 1 / -1; }
+.words { display: flex; flex-wrap: wrap; gap: 6px 26px; padding: 0; margin-top: 18px; list-style: none; font-size: clamp(20px, 2.35vw, 34px); line-height: 1.4; letter-spacing: -.01em; }
+.example { margin-top: auto; padding: clamp(18px, 2vw, 28px); border-radius: 12px; background: #fff; }
+.example p + p { margin-top: 6px; }
+.url { font-size: 16px; color: var(--soft); }
+.url b { color: var(--action); }
+.big { font-size: clamp(21px, 1.9vw, 27px); line-height: 1.25; }
+.link { color: var(--action); }
+del { color: var(--soft); }
+
+/* Pricing and form */
+.start { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; padding: clamp(80px, 10vw, 150px) 0; }
+.start > * { padding: clamp(24px, 3.4vw, 52px); border-radius: 16px; }
+.price { display: flex; flex-direction: column; align-items: flex-start; gap: 18px; background: var(--ink); color: #fff; }
+.amount { font-size: clamp(50px, 6.4vw, 92px); line-height: 1; font-weight: 640; letter-spacing: -.04em; }
+.price ul { padding: 0; list-style: none; width: 100%; margin-bottom: 12px; }
+.price li { padding: 13px 0; border-top: 1px solid rgb(255 255 255 / .2); }
+.price .button { margin-top: auto; background: #fff; color: var(--ink); }
+.price .button:hover { background: #dfe4fb; }
+.price :focus-visible { outline-color: #fff; }
+.signup { border: 1px solid var(--line); scroll-margin-top: 20px; }
+.signup h2 { font-size: clamp(30px, 3.2vw, 46px); }
+.field { margin-top: 24px; }
+label { display: block; margin-bottom: 6px; font-weight: 600; }
+input { width: 100%; padding: 14px; border: 1px solid #858aa0; border-radius: 10px; background: #fff; color: inherit; font: inherit; }
+input[aria-invalid="true"] { border-color: var(--error); box-shadow: 0 0 0 1px var(--error); }
+.error { min-height: 27px; margin-top: 4px; color: var(--error); font-size: 17px; }
+.signup .button { width: 100%; margin-top: 12px; }
+#success:focus { outline: none; }
+#success p { margin-top: 16px; }
+
+footer { padding-block: 28px; border-top: 1px solid var(--line); color: var(--soft); font-size: 16px; }
+
+@media (max-width: 800px) {
+  .langs { grid-template-columns: 1fr 1fr; }
+  .grid, .start { grid-template-columns: 1fr; }
+  .words { gap: 4px 18px; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+</style>
+</head>
+<body>
+
+<header>
+  <a class="logo" href="#top">Versalo</a>
+  <nav><a href="#pricing">Pricing</a></nav>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <h1>Sell in 30 languages by Friday</h1>
+    <p class="lead">Versalo translates your whole Shopify store in one click: products, menus and checkout buttons. Shoppers abroad read it in their own language.</p>
+    <a class="button" href="#signup">Translate my store</a>
+
+    <!-- One product, four storefront languages -->
+    <div class="shop">
+      <svg viewBox="0 0 1200 320" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Woven wool blanket with coral, cobalt and cream stripes">
+        <defs>
+          <pattern id="zig" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M-10 30L10 10l20 20L50 10" fill="none" stroke="#f7efe2" stroke-width="7"/></pattern>
+          <pattern id="gem" y="120" width="60" height="80" patternUnits="userSpaceOnUse"><path d="M30 8l26 32-26 32L4 40z" fill="#ee6a4d"/><path d="M30 26l12 14-12 14-12-14z" fill="#f7efe2"/></pattern>
+          <pattern id="weave" width="4" height="4" patternUnits="userSpaceOnUse"><path d="M0 0h2v2H0zM2 2h2v2H2z" fill="#15182b" opacity=".1"/></pattern>
+        </defs>
+        <path fill="#f7efe2" d="M0 0h1200v320H0z"/>
+        <path fill="#ee6a4d" d="M0 0h1200v40H0zM0 280h1200v40H0z"/>
+        <path fill="#2340c7" d="M0 56h1200v8H0zM0 256h1200v8H0zM0 80h1200v40H0zM0 200h1200v40H0z"/>
+        <path fill="url(#zig)" d="M0 0h1200v40H0zM0 80h1200v40H0zM0 200h1200v40H0zM0 280h1200v40H0z"/>
+        <path fill="url(#gem)" d="M0 120h1200v80H0z"/>
+        <path fill="url(#weave)" d="M0 0h1200v320H0z"/>
+      </svg>
+      <div class="langs">
+        <div lang="en"><strong>Wool blanket</strong><p>Woven by hand, warm all winter.</p><span>Add to cart</span></div>
+        <div lang="de"><strong>Wolldecke</strong><p>Von Hand gewebt, warm den ganzen Winter.</p><span>In den Warenkorb</span></div>
+        <div lang="ja"><strong>ウールブランケット</strong><p>手織りで、冬の間ずっと暖か。</p><span>カートに入れる</span></div>
+        <div lang="ar" dir="rtl"><strong>بطانية صوف</strong><p>منسوجة يدويًا، دافئة طوال الشتاء.</p><span>أضف إلى السلة</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="benefits">
+    <h2>Your store, ready for shoppers abroad</h2>
+    <div class="grid">
+
+      <article class="benefit wide">
+        <h3>One click, 30 languages</h3>
+        <p>Install the app and choose your languages. You keep your theme and your apps, and you don’t copy a single product by hand.</p>
+        <ul class="words" aria-label="“Add to cart” in 30 languages">
+          <li lang="de">In den Warenkorb</li>
+          <li lang="fr">Ajouter au panier</li>
+          <li lang="es">Añadir al carrito</li>
+          <li lang="it">Aggiungi al carrello</li>
+          <li lang="pt">Adicionar ao carrinho</li>
+          <li lang="nl">In winkelwagen</li>
+          <li lang="sv">Lägg i varukorgen</li>
+          <li lang="da">Læg i kurv</li>
+          <li lang="nb">Legg i handlekurv</li>
+          <li lang="fi">Lisää ostoskoriin</li>
+          <li lang="pl">Dodaj do koszyka</li>
+          <li lang="cs">Přidat do košíku</li>
+          <li lang="sk">Pridať do košíka</li>
+          <li lang="hu">Kosárba</li>
+          <li lang="ro">Adaugă în coș</li>
+          <li lang="bg">Добави в количката</li>
+          <li lang="el">Προσθήκη στο καλάθι</li>
+          <li lang="uk">Додати в кошик</li>
+          <li lang="tr">Sepete ekle</li>
+          <li lang="ar" dir="rtl">أضف إلى السلة</li>
+          <li lang="he" dir="rtl">הוספה לסל</li>
+          <li lang="hi">कार्ट में डालें</li>
+          <li lang="ja">カートに入れる</li>
+          <li lang="ko">장바구니에 담기</li>
+          <li lang="zh-Hans">加入购物车</li>
+          <li lang="lt">Į krepšelį</li>
+          <li lang="th">หยิบใส่ตะกร้า</li>
+          <li lang="vi">Thêm vào giỏ hàng</li>
+          <li lang="id">Tambah ke keranjang</li>
+          <li lang="hr">Dodaj u košaricu</li>
+        </ul>
+      </article>
+
+      <article class="benefit">
+        <h3>Google can find every translation</h3>
+        <p>Each language gets its own indexable pages, with translated titles and hreflang tags. A shopper in Berlin can search in German and land on your German page.</p>
+        <div class="example" lang="de">
+          <p class="url">yourstore.com/<b>de</b>/wolldecke</p>
+          <p class="big link">Wolldecke, von Hand gewebt</p>
+          <p>Warm den ganzen Winter. Jetzt online bestellen.</p>
+        </div>
+      </article>
+
+      <article class="benefit">
+        <h3>It still sounds like your brand</h3>
+        <p>Change any line you don’t like and Versalo keeps your version. Lock brand and product names so they are never translated.</p>
+        <div class="example">
+          <p class="url">Your edit, French</p>
+          <p class="big"><del lang="fr">Restez au chaud</del></p>
+          <p class="big" lang="fr">L’hiver peut attendre</p>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="start">
+    <div class="price" id="pricing">
+      <h2>Starter</h2>
+      <p class="amount">$19/month</p>
+      <ul>
+        <li>One Shopify store, all 30 languages</li>
+        <li>Indexable pages with hreflang tags</li>
+        <li>Edit any translation yourself</li>
+        <li>Locked brand and product names</li>
+      </ul>
+      <a class="button" href="#signup">Choose Starter</a>
+    </div>
+
+    <div class="signup" id="signup">
+      <form id="form" method="post" novalidate>
+        <h2>Start with your store</h2>
+        <div class="field">
+          <label for="name">Name</label>
+          <input id="name" name="name" type="text" autocomplete="name" aria-describedby="name-error">
+          <p class="error" id="name-error"></p>
+        </div>
+        <div class="field">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" autocomplete="email" aria-describedby="email-error">
+          <p class="error" id="email-error"></p>
+        </div>
+        <button class="button" type="submit">Get Starter</button>
+      </form>
+      <div id="success" role="status" tabindex="-1" hidden>
+        <h2>You’re signed up</h2>
+        <p class="lead">Thanks, <span id="who"></span>. Your Starter plan request is in.</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>Versalo is a fictional product, built as a work sample. The form does not send or store your details.</footer>
+
+<script>
+window.dataLayer = window.dataLayer || [];
+
+const form = document.getElementById('form');
+const success = document.getElementById('success');
+
+// Each rule returns an error message, or '' when the value is fine.
+const rules = {
+  name: value => value ? '' : 'Enter your name.',
+  email: value => /^[^\s@]+@([^\s@.]+\.)+[^\s@.]{2,}$/.test(value) ? '' : 'Enter a valid email, like name@example.com.'
+};
+
+function check(input) {
+  const message = rules[input.name](input.value.trim());
+  document.getElementById(input.name + '-error').textContent = message;
+  input.setAttribute('aria-invalid', message ? 'true' : 'false');
+  return !message;
+}
+
+// Once a field shows an error, re-check it while the visitor types.
+form.addEventListener('input', event => {
+  if (event.target.getAttribute('aria-invalid') === 'true') check(event.target);
+});
+
+form.addEventListener('submit', event => {
+  event.preventDefault();
+  if (form.hidden) return; // already signed up: never count a lead twice
+
+  const invalid = [form.elements.name, form.elements.email].filter(input => !check(input));
+  if (invalid.length) {
+    invalid[0].focus();
+    return;
+  }
+
+  window.dataLayer.push({event: "generate_lead", plan: "starter"});
+
+  document.getElementById('who').textContent = form.elements.name.value.trim();
+  form.hidden = true;
+  success.hidden = false;
+  success.focus();
+});
+</script>
+</body>
+</html>

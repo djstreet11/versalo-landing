@@ -2,7 +2,7 @@
 
 A one-page landing page for Versalo, a fictional app that translates Shopify stores into 30 languages. Built as a work sample.
 
-Live: https://djstreet11.github.io/versalo-landing/
+Live: https://versalo-landing-teal.vercel.app/
 
 ## Files
 
